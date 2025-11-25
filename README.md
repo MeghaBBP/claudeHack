@@ -1,2 +1,1 @@
-# claudeHack
-Repository created per user request
+Welcome to MCP server world...
